@@ -1,0 +1,113 @@
+src/
+├── assets/
+│   ├── hero.png
+│   ├── react.svg
+│   └── vite.svg
+│
+├── components/
+│   ├── home/
+│   │   ├── CartDropdown.tsx
+│   │   ├── CategorySection.tsx
+│   │   ├── EmptyState.tsx
+│   │   ├── Filters.tsx
+│   │   ├── Footer.tsx
+│   │   ├── Navbar.tsx
+│   │   ├── Pagination.tsx
+│   │   ├── PlatformIcon.tsx
+│   │   ├── ProductCard.tsx
+│   │   ├── SearchSection.tsx
+│   │   └── Sidebar.tsx
+│   │
+│   ├── ui/
+│   │   ├── Alert.tsx
+│   │   ├── Button.tsx
+│   │   ├── Checkbox.tsx
+│   │   ├── Divider.tsx
+│   │   ├── Input.tsx
+│   │   ├── PasswordInput.tsx
+│   │   └── Spinner.tsx
+│   │
+│   ├── admin/          (trống)
+│   └── AuthCard.tsx
+│
+├── config/
+│   ├── axiosClient.ts
+│   └── routes.config.ts
+│
+├── data/
+│   └── products.ts
+│
+├── features/
+│   ├── auth/
+│   │   ├── LoginPage.tsx
+│   │   └── RegisterPage.tsx
+│   │
+│   ├── deposit/
+│   │   ├── components/
+│   │   │   ├── CopyButton.tsx
+│   │   │   ├── Countdown.tsx
+│   │   │   ├── EmptyHistory.tsx
+│   │   │   ├── InfoRow.tsx
+│   │   │   ├── PaymentStatusPanel.tsx
+│   │   │   ├── QRCodeDisplay.tsx
+│   │   │   ├── StatusBadge.tsx
+│   │   │   └── SuccessPanel.tsx
+│   │   │
+│   │   ├── services/
+│   │   │   ├── deposit.service.ts
+│   │   │   └── depositService.ts
+│   │   │
+│   │   ├── DepositPage.tsx
+│   │   └── types.ts
+│   │
+│   ├── profile/
+│   │   ├── components/
+│   │   │   ├── TabBilling.tsx
+│   │   │   ├── TabNotifications.tsx
+│   │   │   ├── TabOverview.tsx
+│   │   │   ├── TabPassword.tsx
+│   │   │   └── TabSecurity.tsx
+│   │   │
+│   │   ├── services/
+│   │   │   └── profileService.ts
+│   │   │
+│   │   └── ProfilePage.tsx
+│   │
+│   ├── wallet/
+│   │   └── services/
+│   │       └── walletService.ts
+│   │
+│   ├── admin/          (trống)
+│   ├── home/           (trống)
+│   └── order/          (trống)
+│
+├── hooks/
+│   └── useNavbarLogic.ts
+│
+├── layouts/            (trống)
+│
+├── lib/
+│   └── validation.ts
+│
+├── pages/
+│   └── HomePage.tsx
+│
+├── routes/
+│   └── AppRoutes.tsx
+│
+├── services/
+│   ├── category.service.ts
+│   └── sidebar.service.ts
+│
+├── stores/
+│   └── authStore.ts
+│
+├── types/
+│   ├── category.types.ts
+│   ├── profile.ts
+│   └── sidebar.types.ts
+│
+├── App.css
+├── App.tsx
+├── index.css
+└── main.tsx

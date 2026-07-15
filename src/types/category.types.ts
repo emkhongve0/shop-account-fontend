@@ -15,3 +15,8 @@ export interface Category {
     keywords: string;
   };
 }
+
+export interface CategoryFilterState {
+  search: string;
+  status: string;
+}

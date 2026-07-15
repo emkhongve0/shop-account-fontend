@@ -19,3 +19,8 @@ export interface Product {
   categoryName: string; // Tên danh mục liên kết qua Relation
   stock: number; // Số lượng tài khoản thực tế còn trong kho
 }
+
+export interface ProductFilterState {
+  search: string;
+  status: string;
+}
